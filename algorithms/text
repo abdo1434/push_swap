@@ -1,0 +1,79 @@
+ push_swap/
+│
+├── Makefile
+├── push_swap.h
+├── README.md
+│
+├── src/
+│   │
+│   ├── main.c
+│   │
+│   ├── parsing/
+│   │   ├── parse_args.c
+│   │   ├── split_args.c
+│   │   ├── validate_args.c
+│   │   ├── check_number.c
+│   │   ├── check_duplicates.c
+│   │   └── free_split.c
+│   │
+│   ├── stack/
+│   │   ├── stack_new.c
+│   │   ├── stack_add_back.c
+│   │   ├── stack_add_front.c
+│   │   ├── stack_last.c
+│   │   ├── stack_size.c
+│   │   ├── stack_clear.c
+│   │   └── stack_utils.c
+│   │
+│   ├── operations/
+│   │   ├── push.c
+│   │   ├── swap.c
+│   │   ├── rotate.c
+│   │   └── reverse_rotate.c
+│   │
+│   ├── indexing/
+│   │   ├── init_index.c
+│   │   └── assign_index.c
+│   │
+│   ├── algorithms/
+│   │   ├── simple_sort.c
+│   │   ├── small_sort.c
+│   │   ├── turk_sort.c
+│   │   │
+│   │   ├── target/
+│   │   │   ├── find_target.c
+│   │   │   └── set_target.c
+│   │   │
+│   │   ├── cost/
+│   │   │   ├── calculate_cost.c
+│   │   │   └── find_cheapest.c
+│   │   │
+│   │   └── push/
+│   │       ├── push_initial.c
+│   │       ├── push_cheapest.c
+│   │       └── push_back.c
+│   │
+│   ├── rotations/
+│   │   ├── rotate_a.c
+│   │   ├── rotate_b.c
+│   │   ├── rotate_both.c
+│   │   └── final_rotate.c
+│   │
+│   ├── utils/
+│   │   ├── find_min.c
+│   │   ├── find_max.c
+│   │   ├── find_position.c
+│   │   ├── rotation_cost.c
+│   │   ├── ft_abs.c
+│   │   └── is_sorted.c
+│   │
+│   └── free/
+│       └── free_all.c
+│
+└── bonus/
+    ├── checker.c
+    ├── checker.h
+    └── get_next_line/
+        ├── get_next_line.c
+        ├── get_next_line_utils.c
+        └── get_next_line.h
